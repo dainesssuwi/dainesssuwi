@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Dainess Reuben Suwi 👋
+**Medical Doctor | Clinical Pharmacologist | Academic**
+I am a medical doctor and academic (assistant lecturer) with postgraduate training in clinical pharmacology and experience in clinical care, medical education and research.
+My interests lie at the intersection of pharmacology, neuroscience and computational medicine, with a particular interest in understanding disease mechanisms, drug action and individual variability in treatment response.
+## 🧠 Research Interests
+- Computational neuroscience and neuroplasticity
+- Neuropharmacology and neurovascular research
+- Pharmacogenomics and precision medicine
+- Artificial intelligence in drug discovery and healthcare
+- Neuroimaging and biomedical data science
+## 💻 Currently Learning
+- Python programming
+- Data science and statistical computing
+- Machine learning and artificial intelligence
+- Bioinformatics
+- Computational neuroscience
+## 🔬 Research Experience
+My previous research includes investigating antipsychotic medication adherence and associated factors among adults with psychotic disorders in Tanzania and contributing in different stroke projects/researches
+## 🚀 My Learning Journey
+I am developing computational skills to investigate complex biological and clinical research questions.
+This space documents my projects, experiments, learning progress and contributions to interdisciplinary research.
+## 🤝 Collaboration
 
-<!--
-**dainesssuwi/dainesssuwi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I welcome opportunities for research collaboration, mentorship and interdisciplinary knowledge exchange.
